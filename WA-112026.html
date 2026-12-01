@@ -729,7 +729,7 @@ function render(){
   };
   document.querySelectorAll('[data-bind]').forEach(n=>{
     const k=n.dataset.bind;
-    if (k==='blended'){ n.innerHTML = '~' + $d(Math.round(r.blended/10)*10) + '<small>blended</small>'; return; }
+    if (k==='blended'){ n.innerHTML = '~' + $d(Math.round(r.blended/5)*5) + '<small>blended</small>'; return; }
     if (k==='annual' && n.classList.contains('big')){ n.textContent = '~' + vals.annual; return; }
     if (k in vals) n.textContent = vals[k];
   });
