@@ -5,11 +5,11 @@
 <script>(function(){try{if(localStorage.getItem('brivio_notrack')==='1'||new URLSearchParams(location.search).get('notrack')==='1')return}catch(e){}!function(m,n,e,t,l,o,g,y){var u,a,f=function(h){return!(h in m)||(m.console&&m.console.log&&m.console.log("FullStory namespace conflict. Please use a different namespace."),!1)}(l);f&&(g=m[l]=function(){var b=function(b,d,j,r){r=r||2;var i,c=/Async$/;return c.test(b)&&(b=b.replace(c,""),"function"==typeof Promise)?new Promise((function(i,c){h(b,d,j,i,c,r)})):h(b,d,j,i,i,r)};function h(h,d,j,r,i,c){return b._api?b._api(h,d,j,r,i,c):(b.q&&b.q.push([h,d,j,r,i,c]),null)}return b.q=[],b}(),y=function(b){function h(h){"function"==typeof h[4]&&h[4](new Error(b))}var d=g.q;if(d){for(var j=0;j<d.length;j++)h(d[j]);d.length=0,d.push=h}},function(){var b="script",d=n.createElement(b);d.async=!0,d.crossOrigin="anonymous",d.src="https://"+t+"?org="+o,d.setAttribute("data-fs-namespace",l),d.onerror=function(){y("Error loading "+t)};var c=n.getElementsByTagName(b)[0];c&&c.parentNode?c.parentNode.insertBefore(d,c):n.head.appendChild(d)}(),function(){function b(){}function h(b,h,d){g(b,h,d,1)}function d(b,d,j){h("setProperties",{type:b,properties:d},j)}function j(b,h){d("user",b,h)}function r(b,h,d){j({uid:b},d),h&&j(h,d)}g.identify=r,g.setUserVars=j,g.identifyAccount=b,g.clearUserCookie=b,g.setVars=d,g.event=function(b,d,j){h("trackEvent",{name:b,properties:d},j)},g.anonymize=function(){r(!1)},g.shutdown=function(){h("shutdown")},g.restart=function(){h("restart")},g.log=function(b,d){h("log",{level:b,msg:d})},g.consent=function(b){h("setIdentity",{consent:!arguments.length||b})}}(),u="fetch",a="XMLHttpRequest",g._w={},g._w[a]=m[a],g._w[u]=m[u],m[u]&&(m[u]=function(){return g._w[u].apply(this,arguments)}),g("init",{env:{orgId:o,host:e,script:t}}),g._v="2.1.0")}(window,document,"fullstory.com","edge.fullstory.com/s/fs.js","FS","o-259Z1B-na1");})();</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bill Luke Financial | Proposal</title>
-<meta name="description" content="A proposal to launch Bill Luke Financial, Bill Luke's own captive lender, powered by Brivio.">
+<title>LukeFinance | Proposal</title>
+<meta name="description" content="A proposal to launch LukeFinance, Bill Luke's own captive lender, powered by Brivio.">
 <meta name="robots" content="noindex, nofollow, noarchive, nosnippet">
 <meta name="referrer" content="no-referrer">
-<meta property="og:title" content="Bill Luke Financial | Proposal">
+<meta property="og:title" content="LukeFinance | Proposal">
 <meta property="og:description" content="Proposal prepared for Bill Luke by Brivio Capital. December 2026.">
 <meta name="color-scheme" content="light">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -19,7 +19,7 @@
 :root{
   --blue:#183668;          /* Bill Luke header + button navy */
   --blue-2:#24508F;        /* lighter step of navy */
-  --sky:#8FB3E3;           /* light blue accent for dark backgrounds */
+  --sky:#ABC4ED;           /* Bill Luke LukeCare light blue */
   --blue-dk:#0F1E40;       /* Bill Luke deep navy */
   --blue-lt:#EEF2F8;       /* light tint of navy */
   --grad:linear-gradient(to right,#24508F,#183668);
@@ -73,7 +73,7 @@ section{scroll-margin-top:90px}
 @media (max-width:900px){.brand .for{display:none}.head .container{height:58px}.brand{height:58px}.brand img{height:38px}.brand .tab{padding:6px 10px 8px;transform:translateY(6px)}}
 
 /* ---------- Hero (full-bleed photo, centered) ---------- */
-.hero{position:relative;min-height:74vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:#1b1b1b url("assets/blfs/hero.jpg") center 40%/cover no-repeat;text-align:center}
+.hero{position:relative;min-height:74vh;display:flex;align-items:center;color:#fff;overflow:hidden;background:#0F1E40;text-align:center}
 .hero::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 60% 55% at 50% 50%,rgba(0,0,0,.45) 0%,rgba(0,0,0,0) 100%),linear-gradient(180deg,rgba(0,0,0,.65) 0%,rgba(0,0,0,.58) 45%,rgba(0,0,0,.8) 100%)}
 .hero .container{position:relative;z-index:1;width:100%;padding-top:88px;padding-bottom:96px;text-shadow:0 2px 24px rgba(0,0,0,.45)}
 .hero .pre{font-size:clamp(12px,1.5vw,20px);letter-spacing:.3em;color:#fff}
@@ -344,6 +344,13 @@ h1,.btn,.pre,.hcard .who,.stat .k,.lbl{font-family:var(--font)}
 .sq-mark{width:36px;height:36px;flex:none;display:grid;place-items:center;border-radius:6px;background:var(--blue);color:#fff;font-size:14px;font-weight:800}
 .h2 .blue,.nums h2 .blue{display:block}
 @media (min-width:641px){.h2,.nums h2{white-space:nowrap}}
+.hero h1.lf-h1{margin:22px auto 0;line-height:0}
+.hero h1.lf-h1 img{display:block;margin:0 auto;width:min(560px,84vw);height:auto;filter:drop-shadow(0 2px 18px rgba(0,0,0,.45))}
+.p-brand img.lf{height:40px}
+.hero::before{background:radial-gradient(ellipse 60% 55% at 50% 48%,rgba(171,196,237,.12) 0%,rgba(15,30,64,0) 70%)}
+.hero .container{text-shadow:none}
+.hero .pre{color:#ABC4ED}
+.hero h1.lf-h1 img{filter:none}
 </style>
 </head>
 <body>
@@ -359,7 +366,7 @@ h1,.btn,.pre,.hcard .who,.stat .k,.lbl{font-family:var(--font)}
   <div class="container">
     <a class="brand" href="#top" aria-label="Bill Luke">
       <span class="tab"><img src="assets/blfs/logo-navy.png" alt="Bill Luke" data-fallback="Bill Luke"></span>
-      <span class="for"><b>Bill Luke Financial</b>Proposal from Brivio · Dec 2026</span>
+      <span class="for"><b>LukeFinance</b>Proposal from Brivio · Dec 2026</span>
     </a>
     <nav class="links" aria-label="Sections">
       <a href="#how">How it works</a>
@@ -376,7 +383,7 @@ h1,.btn,.pre,.hcard .who,.stat .k,.lbl{font-family:var(--font)}
 <section class="hero">
   <div class="container">
     <div class="pre">Proposal for Bill Luke</div>
-    <h1>Bill Luke Financial</h1>
+    <h1 class="lf-h1"><img src="assets/blfs/lukefinance-white.png" alt="LukeFinance"></h1>
     <p class="lede">Your own captive lender. Loans carry <b>the Bill Luke brand</b>, Brivio runs the infrastructure behind them, and the F&amp;I process stays business as usual.</p>
     <div class="cta">
       <a class="btn" href="#math">See the math</a>
@@ -507,16 +514,16 @@ h1,.btn,.pre,.hcard .who,.stat .k,.lbl{font-family:var(--font)}
       <div class="vp-panel on" role="tabpanel" id="p-brand" aria-labelledby="t-brand">
         <div>
           <h3>Every touchpoint says Bill Luke</h3>
-          <p class="p">From contract to payoff letter, your customer deals with Bill Luke Financial and the store that sold the car. Brivio does not appear.</p>
+          <p class="p">From contract to payoff letter, your customer deals with LukeFinance and the store that sold the car. Brivio does not appear.</p>
           <ul class="chips"><li>Your brand on every contract</li><li>Branded customer website</li><li>Servicing in your name</li></ul>
         </div>
         <div>
           <span class="sample">Sample customer website · illustrative</span>
-          <div class="browser" aria-label="Sample Bill Luke Financial customer website (illustration)">
-            <div class="chrome"><span class="dots"><i></i><i></i><i></i></span><span class="url">billlukeautos.com/financial-services/account</span></div>
+          <div class="browser" aria-label="Sample LukeFinance customer website (illustration)">
+            <div class="chrome"><span class="dots"><i></i><i></i><i></i></span><span class="url">billlukeautos.com/lukefinance/account</span></div>
             <div class="p-util"></div>
             <div class="p-top">
-              <div class="p-brand"><img src="assets/blfs/logo-navy.png" alt="Bill Luke" data-fallback="Bill Luke"><span>Auto Financial Services</span></div>
+              <div class="p-brand"><img class="lf" src="assets/blfs/lukefinance-navy.png" alt="LukeFinance"><span>A Bill Luke company</span></div>
               <nav aria-hidden="true"><span class="on">Account</span><span>Payments</span><span>Documents</span><span>Offers</span></nav>
             </div>
             <div class="p-body">
@@ -596,7 +603,7 @@ h1,.btn,.pre,.hcard .who,.stat .k,.lbl{font-family:var(--font)}
         <p class="take">A team dedicated to partnering with you</p>
       </div>
       <div class="pcard">
-        <h3><span class="sq-mark" aria-hidden="true">BL</span>What we need from you</h3>
+        <h3><img class="sq" src="assets/blfs/mark.png" alt="Bill Luke">What we need from you</h3>
         <ul class="ticks">
           <li><svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10.5 4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Your lending brand</b></span></li>
           <li><svg width="16" height="16" viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10.5 4 4 8-9" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>A standard dealer agreement</b></span></li>
@@ -609,7 +616,7 @@ h1,.btn,.pre,.hcard .who,.stat .k,.lbl{font-family:var(--font)}
     <div class="steps">
       <div class="step"><div class="n">1</div><h4>Choose the brand</h4><p>Pick your lending brand. We set up contracts, the customer website and servicing under it.</p></div>
       <div class="step"><div class="n">2</div><h4>Sign the agreement</h4><p>Sign a standard dealer agreement. We onboard your F&amp;I teams on DealerTrack and RouteOne.</p></div>
-      <div class="step"><div class="n">3</div><h4>Go live</h4><p>Bill Luke Financial launches across every store and starts funding loans.</p></div>
+      <div class="step"><div class="n">3</div><h4>Go live</h4><p>LukeFinance launches across every store and starts funding loans.</p></div>
     </div>
   </div>
 </section>
@@ -828,7 +835,7 @@ render();
     formspree: 'https://formspree.io/f/xbdbozza',
     clarity: 'ypy955s9lz',
     draft: false,
-    proposal: 'Bill Luke Financial Dec 2026',
+    proposal: 'LukeFinance Dec 2026',
     hosts: ['briviocapital.com','www.briviocapital.com'],
     idleSendMs: 15000,        // tab hidden this long = visit over
     checkpointMs: 180000,     // or send after 3 min of reading
