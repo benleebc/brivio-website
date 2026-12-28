@@ -462,7 +462,11 @@ function CalculatorPage({ onGoHome, onContact }) {
         }}>
           <img src={window.__resources.brivioLockup} alt="Brivio Capital" style={{ height: isMobile ? 24 : 28, opacity: 0.75 }} />
           <span style={{ color: cT.steel, fontSize: isMobile ? 10 : 11, fontWeight: 300, letterSpacing: '0.18em' }}>CAPITAL.&nbsp;&nbsp;CONNECTION.&nbsp;&nbsp;MOMENTUM.</span>
-          <span style={{ color: 'rgba(101,107,114,0.4)', fontSize: isMobile ? 10 : 11 }}>© 2026 Brivio Capital</span>
+          <span style={{ display: 'flex', flexDirection: 'column', gap: 4, alignItems: isMobile ? 'center' : 'flex-end', textAlign: isMobile ? 'center' : 'right' }}>
+            <span style={{ color: 'rgba(245,247,249,0.62)', fontSize: isMobile ? 10 : 11 }}>55 Post Rd W, 2nd Floor, Westport, CT 06880</span>
+            <a href="tel:+12039369718" style={{ color: 'rgba(245,247,249,0.62)', fontSize: isMobile ? 10 : 11, textDecoration: 'none' }}>(203) 936-9718</a>
+            <span style={{ color: 'rgba(101,107,114,0.4)', fontSize: isMobile ? 10 : 11 }}>© 2026 Brivio Capital</span>
+          </span>
         </div>
       </footer>
     </div>

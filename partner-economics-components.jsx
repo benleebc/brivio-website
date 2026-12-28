@@ -247,7 +247,7 @@ function PTierCard({ tag, title, sub, income, incomeLabel, rows, note, learnMore
       position: 'relative', overflow: 'hidden', ...cardSt,
     }}>
       <div style={{ position: 'absolute', top: 0, left: 0, right: 0, height: 2, background: `linear-gradient(90deg, ${pT.brass}, ${pT.brassLight})` }} />
-      <div style={{ fontSize: 11, fontWeight: 600, letterSpacing: '0.15em', color: pT.brass, textTransform: 'uppercase', marginBottom: 10 }}>{tag}</div>
+      <div style={{ fontSize: 11, fontWeight: 600, letterSpacing: '0.12em', color: pT.brass, textTransform: 'uppercase', marginBottom: 10, whiteSpace: 'nowrap' }}>{tag}</div>
       <h3 style={{ fontFamily: P_FONT_DISPLAY, fontSize: 30, fontWeight: 500, color: pT.offwhite, margin: '0 0 10px', letterSpacing: '-0.02em' }}>{title}</h3>
       <p style={{ fontSize: 13.5, color: pT.bodyText, lineHeight: 1.6, margin: '0 0 24px' }}>{sub}</p>
       <div style={{ marginBottom: 24 }}>
@@ -583,7 +583,7 @@ function PartnerEconomicsPage() {
             note="On top of your existing finance reserve." />
           <PTierCard isMobile={isMobile} isTablet={isTablet}
             learnMore={P_LEARN.t2} learnOpen={learnOpen} onToggleLearn={() => setLearnOpen(o => !o)}
-            tag="Partial capital · Capital Partner" title="Invest"
+            tag="Partial capital · Partner" title="Invest"
             sub="You invest alongside Brivio in loans to your own customers and earn lending income on that money, year after year."
             income={r.t2Income} incomeLabel="per year at steady state"
             rows={[
@@ -634,7 +634,11 @@ function PartnerEconomicsPage() {
             <img src={window.__resources.brivioLockup} alt="Brivio Capital" style={{ height: isMobile ? 24 : 28, opacity: 0.75 }} />
           </a>
           <span style={{ color: pT.steel, fontSize: isMobile ? 10 : 11, fontWeight: 300, letterSpacing: '0.18em' }}>CAPITAL.&nbsp;&nbsp;CONNECTION.&nbsp;&nbsp;MOMENTUM.</span>
-          <span style={{ color: 'rgba(101,107,114,0.4)', fontSize: isMobile ? 10 : 11 }}>© 2026 Brivio Capital</span>
+          <span style={{ display: 'flex', flexDirection: 'column', gap: 4, alignItems: isMobile ? 'center' : 'flex-end', textAlign: isMobile ? 'center' : 'right' }}>
+            <span style={{ color: 'rgba(245,247,249,0.62)', fontSize: isMobile ? 10 : 11 }}>55 Post Rd W, 2nd Floor, Westport, CT 06880</span>
+            <a href="tel:+12039369718" style={{ color: 'rgba(245,247,249,0.62)', fontSize: isMobile ? 10 : 11, textDecoration: 'none' }}>(203) 936-9718</a>
+            <span style={{ color: 'rgba(101,107,114,0.4)', fontSize: isMobile ? 10 : 11 }}>© 2026 Brivio Capital</span>
+          </span>
         </div>
       </footer>
     </div>
