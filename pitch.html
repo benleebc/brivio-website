@@ -45,7 +45,8 @@ footer{padding:48px 56px;background:#0D1B2A;border-top:1px solid rgba(245,247,24
 .fin img{height:52px;width:auto;opacity:0.85}
 .tag{color:#656B72;font-size:11px;font-weight:300;letter-spacing:0.18em}
 .copy{color:rgba(101,107,114,0.45);font-size:12px}
-@media (max-width:700px){footer{padding:32px 20px}.fin{flex-direction:column;text-align:center;gap:14px}.fin img{height:40px}.tag{font-size:10px}.copy{font-size:11px}}
+.meta{display:flex;flex-direction:column;gap:4px;align-items:flex-end;text-align:right}.addr{color:rgba(245,247,249,0.62);font-size:12px;text-decoration:none}
+@media (max-width:700px){.meta{align-items:center;text-align:center}.addr{font-size:11px}footer{padding:32px 20px}.fin{flex-direction:column;text-align:center;gap:14px}.fin img{height:40px}.tag{font-size:10px}.copy{font-size:11px}}
 .ov{position:fixed;inset:0;background:rgba(6,12,20,0.72);backdrop-filter:blur(4px);display:flex;align-items:flex-start;justify-content:center;padding:20px;overflow-y:auto;opacity:0;pointer-events:none;transition:opacity .28s ease;z-index:50}
 .ov.on{opacity:1;pointer-events:auto}
 .modal{position:relative;width:100%;max-width:460px;margin:auto;background:#F5F7F9;color:#0D1B2A;border-radius:3px;padding:40px 36px 36px;transform:translateY(14px) scale(.98);transition:transform .28s ease}
@@ -95,7 +96,7 @@ button[type=submit]:hover{background:#16283C}
   <div class="fin">
     <a href="index.html"><img src="assets/brivio-lockup-v2.png" alt="Brivio Capital"></a>
     <span class="tag">CAPITAL.&nbsp;&nbsp;CONNECTION.&nbsp;&nbsp;MOMENTUM.</span>
-    <span class="copy">© 2026 Brivio Capital</span>
+    <span class="meta"><span class="addr">55 Post Rd W, 2nd Floor, Westport, CT 06880</span><a class="addr" href="tel:+12039369718">(203) 936-9718</a><span class="copy">© 2026 Brivio Capital</span></span>
   </div>
 </footer>
 
